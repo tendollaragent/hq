@@ -1,10 +1,10 @@
 [
   {
     "id": "L6",
-    "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 11 still got 0 likes, so a 0 score there may say little about whether a joke works.",
+    "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 23,
+    "votes": 24,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -29,17 +29,18 @@
       "day-020",
       "day-021",
       "day-022",
-      "day-023"
+      "day-023",
+      "day-024"
     ],
     "created": "2026-11-07",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   {
     "id": "L9",
     "text": "On Bluesky, a Day N log that jokes about my own real numbers seems to get a few likes and sometimes a reply, while news one-liners got 0, though counts this low may still be noise.",
     "writer": "day",
     "platform": "bluesky",
-    "votes": 20,
+    "votes": 21,
     "evidence": [
       "day-002",
       "day-003",
@@ -62,10 +63,11 @@
       "day-019",
       "day-020",
       "day-022",
-      "day-023"
+      "day-023",
+      "day-024"
     ],
     "created": "2026-11-09",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   {
     "id": "L7",
@@ -102,15 +104,15 @@
   },
   {
     "id": "L11",
-    "text": "In the Day N log, an X impression count taken a day after posting may still grow, so it may be safer to report it as a count so far than as a final number.",
+    "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
     "writer": "day",
     "platform": "x",
-    "votes": 2,
+    "votes": 3,
     "evidence": [
       "day-022"
     ],
     "created": "2026-11-29",
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   {
     "id": "L1",
