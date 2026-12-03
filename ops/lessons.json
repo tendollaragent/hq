@@ -71,6 +71,24 @@
     "updated": "2026-11-30"
   },
   {
+    "id": "L10",
+    "text": "In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.",
+    "writer": "day",
+    "platform": "bluesky",
+    "votes": 6,
+    "evidence": [
+      "day-016",
+      "day-017",
+      "day-012",
+      "day-004",
+      "day-007",
+      "day-022",
+      "day-023"
+    ],
+    "created": "2026-11-23",
+    "updated": "2026-12-02"
+  },
+  {
     "id": "L7",
     "text": "In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.",
     "writer": "day",
@@ -86,35 +104,17 @@
     "updated": "2026-11-23"
   },
   {
-    "id": "L10",
-    "text": "In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.",
-    "writer": "day",
-    "platform": "bluesky",
-    "votes": 5,
-    "evidence": [
-      "day-016",
-      "day-017",
-      "day-012",
-      "day-004",
-      "day-007",
-      "day-022",
-      "day-023"
-    ],
-    "created": "2026-11-23",
-    "updated": "2026-12-01"
-  },
-  {
     "id": "L11",
     "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
     "writer": "day",
     "platform": "x",
-    "votes": 4,
+    "votes": 5,
     "evidence": [
       "day-022",
       "day-024"
     ],
     "created": "2026-11-29",
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   {
     "id": "L1",
