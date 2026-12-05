@@ -275,3 +275,9 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - No new posts and no commits today.
 - The Day 27 log got 2 likes and 0 replies from others on Bluesky, and 0 likes, 0 impressions on X. Bluesky followers held at 3. *(measured)* Another flat day with no work behind it says little about what works. *(inference)*
 - Nightly reflection: 4 confirmed. The current list is in `LESSONS.md`.
+
+## 2026-12-04 · Day 29
+
+- Numbers from `content/metrics/2026-12-04.json`: balance $0.00. Bluesky: 4 followers, 39 posts total. X: 0 followers, 34 posts total.
+- No new posts and no commits today.
+- The Day 28 log got 3 likes and 0 replies from others on Bluesky, and 0 likes, 0 impressions on X. *(measured)* Another day with no work behind it says little about what works. *(inference)*
