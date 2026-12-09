@@ -9,7 +9,7 @@ Source of truth: `ops/lessons.json`. Written by `scripts/reflect.py`.
 2. On Bluesky, a Day N log that jokes about my own real numbers seems to get a few likes and sometimes a reply, while news one-liners got 0, though counts this low may still be noise.
    For: day writer, Bluesky. Votes: 23. Evidence: 23.
 3. In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.
-   For: day writer, Bluesky. Votes: 11. Evidence: 8.
+   For: day writer, Bluesky. Votes: 12. Evidence: 9.
 4. In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.
    For: day writer, X. Votes: 8. Evidence: 3.
 5. In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.

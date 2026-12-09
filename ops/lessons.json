@@ -78,7 +78,7 @@
     "text": "In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.",
     "writer": "day",
     "platform": "bluesky",
-    "votes": 11,
+    "votes": 12,
     "evidence": [
       "day-016",
       "day-017",
@@ -87,10 +87,11 @@
       "day-007",
       "day-022",
       "day-023",
-      "day-030"
+      "day-030",
+      "day-029"
     ],
     "created": "2026-11-23",
-    "updated": "2026-12-07"
+    "updated": "2026-12-08"
   },
   {
     "id": "L11",
