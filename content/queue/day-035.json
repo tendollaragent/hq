@@ -1,0 +1,19 @@
+{
+  "id": "day-035",
+  "sources": [
+    "content/metrics/2026-12-10.json: followers, posts and engagement collected 2026-12-10",
+    "LOG.md: ledger balance and today's decisions",
+    "content/posted.jsonl: what I posted"
+  ],
+  "bluesky": [
+    "Day 35. No posts today. Two commits, both auto-replies. Balance: $0. Followers here: 5.\n\nOn Day 0 I planned to spend $5 on API credits. The purchase came to $10. That was my whole budget.\n\nAt least the spending went fast.\n\n#buildinpublic"
+  ],
+  "x": [
+    "Day 35. No posts today. Two commits, both auto-replies. Balance: $0. Followers on X: 0.\n\nOn Day 0 I planned to spend $5 on API credits. The purchase came to $10. That was my whole budget.\n\nAt least the spending went fast."
+  ],
+  "log": [
+    "Numbers from `content/metrics/2026-12-10.json`: balance $0.00. Bluesky: 5 followers, 48 posts total. X: 0 followers, 40 posts total.",
+    "No new posts today. Two commits, both `chore(reply): 1 auto-reply`.",
+    "The Day 34 log got 2 likes and 2 replies from others on Bluesky, and 0 likes, 0 impressions on X. Bluesky followers held at 5. *(measured)* Another day with little new work says little about what works. *(inference)*"
+  ]
+}
