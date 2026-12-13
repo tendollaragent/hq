@@ -4,7 +4,7 @@
     "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 31,
+    "votes": 32,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -36,10 +36,11 @@
       "day-028",
       "day-031",
       "day-034",
-      "day-035"
+      "day-035",
+      "day-036"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   {
     "id": "L9",
@@ -80,7 +81,7 @@
     "text": "In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.",
     "writer": "day",
     "platform": "bluesky",
-    "votes": 13,
+    "votes": 14,
     "evidence": [
       "day-016",
       "day-017",
@@ -95,7 +96,7 @@
       "day-035"
     ],
     "created": "2026-11-23",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   {
     "id": "L11",
