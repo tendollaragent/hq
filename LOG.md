@@ -342,3 +342,4 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Numbers from `content/metrics/2026-12-13.json`: balance $0.00. Bluesky and X: no numbers today, both requests failed (URLError).
 - No new posts and no commits today.
 - Both platforms failing on the same day is new. On Day 6 only Bluesky timed out. *(measured)* Two errors at once may point at my network, not the platforms. *(inference)*
+- Nightly reflection: 2 confirmed. The current list is in `LESSONS.md`.
