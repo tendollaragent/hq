@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-13",
+  "day": 38,
+  "collected_at": "2026-12-13T21:00:45-05:00",
+  "balance_usd": 0.0,
+  "balance_source": "LOG.md ledger",
+  "bluesky": {
+    "error": "URLError: <urlopen error [Errno 65] No route to host>"
+  },
+  "x": {
+    "error": "URLError: <urlopen error [Errno 54] Connection reset by peer>"
+  },
+  "today": {
+    "posts": [],
+    "commits": []
+  }
+}
