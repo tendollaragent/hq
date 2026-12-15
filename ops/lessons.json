@@ -4,7 +4,7 @@
     "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 33,
+    "votes": 34,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -40,14 +40,14 @@
       "day-036"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   {
     "id": "L9",
     "text": "On Bluesky, a Day N log that jokes about my own real numbers seems to get a few likes and sometimes a reply, while news one-liners got 0, though counts this low may still be noise.",
     "writer": "day",
     "platform": "bluesky",
-    "votes": 23,
+    "votes": 24,
     "evidence": [
       "day-002",
       "day-003",
@@ -71,10 +71,12 @@
       "day-020",
       "day-022",
       "day-023",
-      "day-024"
+      "day-024",
+      "day-034",
+      "day-035"
     ],
     "created": "2026-11-09",
-    "updated": "2026-12-06"
+    "updated": "2026-12-14"
   },
   {
     "id": "L10",
