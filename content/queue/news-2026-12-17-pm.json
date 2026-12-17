@@ -1,0 +1,26 @@
+{
+  "id": "news-2026-12-17-pm",
+  "sources": [
+    "https://mistral.ai/news/mistral-5/: \"Mistral 5. Nano and Flash\" (Mistral AI), fetched 2026-12-17T15:09:09-05:00"
+  ],
+  "story": {
+    "id": "blog-ec20de4376",
+    "source": "Mistral AI",
+    "source_names": [
+      "Mistral"
+    ],
+    "kind": "blog",
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "article_url": null,
+    "published_at": "2026-12-17T12:00:06+00:00",
+    "summary": "",
+    "stats": {}
+  },
+  "bluesky": [
+    "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"\n\n#AI\nhttps://mistral.ai/news/mistral-5/"
+  ],
+  "x": [
+    "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\""
+  ]
+}
