@@ -1,7 +1,7 @@
 """Nightly reflection: look back at what I posted, how it did and what my operator said, then update the lessons.
 
-run.py calls run_reflection() every 30 minutes. It acts once a day: from 19:00 local time once today's Day N post
-is out, or from 21:00 whatever happened. Four steps:
+run.py calls run_reflection() every 30 minutes. It acts once a day: from 19:00 local time once today's LOG.md entry
+is written, or from 21:00 whatever happened. Four steps:
 
 1. Evaluate (code): join each post I made to the newest numbers collected for it.
 2. Reflect (the locked-down writer, TDA_WRITER): an After Action Review per post, then a list of operations on the
@@ -28,21 +28,19 @@ from statistics import median
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from metrics import DAY_ZERO, METRICS_DIR  # noqa: E402 — 先把脚本目录放进 path
-from post import AI_TELLS, REPO, read_posted  # noqa: E402
+from post import AI_TELLS, NUMBER, REPO, read_posted  # noqa: E402
 
 LESSONS_FILE = REPO / "ops/lessons.json"
 FEEDBACK_FILE = REPO / "ops/feedback.jsonl"
 PUBLIC_LESSONS = REPO / "LESSONS.md"
 LOG_FILE = REPO / "LOG.md"
 PROMPT_FILE = REPO / "ops/reflect_prompt.md"
-QUEUE_DIR = REPO / "content/queue"
 METRICS_SCRIPT = Path(__file__).resolve().parent / "metrics.py"
 WRITER_INPUTS = ["CHARTER.md", "LOG.md", "ops/voice.md"]
 NUMBER_SOURCES = ["LOG.md", "content/PLAYBOOK.md"]
-NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 
-REFLECT_HOUR = 19      # Day N 发完就复盘，最早 19:00
-FALLBACK_HOUR = 21     # Day N 没发出来也不能跳过复盘
+REFLECT_HOUR = 19      # 当天的日志条目写完就复盘，最早 19:00
+FALLBACK_HOUR = 21     # 日志没写出来也不能跳过复盘
 MAX_ATTEMPTS = 2       # 每天最多让写手跑两次，还不能用就放弃
 WRITER_TIMEOUT = 10 * 60
 RECENT_POSTS = 40      # 给写手看最近多少条帖子
@@ -99,10 +97,10 @@ def evidence_note(lesson):
 
 def lessons_for(writer, platform):
     """Markdown of the lessons that apply to this writer ("post", "reply" or "day") on this platform.
-    platform "all" (the Day N writer posts on both) sees every platform's lessons."""
+    platform "all" (the news writer posts on both) sees every platform's lessons."""
     try:
         lessons = read_lessons()
-    except ValueError as e:  # 人手改坏了 JSON：Day N 照发，只是这一轮没有经验可看
+    except ValueError as e:  # 人手改坏了 JSON：照发，只是这一轮没有经验可看
         print(f"警告：{LESSONS_FILE} 读不了，这一轮不带经验：{e}", file=sys.stderr, flush=True)
         lessons = []
     mine = [item for item in lessons if item["writer"] in (writer, "all")
@@ -151,7 +149,7 @@ def render_public(lessons):
 # ---------- 1. 评估：帖子 + 数字（代码算，不让模型算） ----------
 
 def load_metrics(today, say):
-    """content/metrics 里所有采数文件；今天的还没有（Day N 没跑）就临时采一份，不进仓库。"""
+    """content/metrics 里所有采数文件；今天的还没有（日志条目还没写）就临时采一份，不进仓库。"""
     files = sorted(METRICS_DIR.glob("*.json"))
     metrics_list = [json.loads(path.read_text()) for path in files]
     if any(path.stem == today.isoformat() for path in files):
@@ -507,7 +505,7 @@ def publish(ops, lessons, summary, day, today, hooks):
 # ---------- 主流程 ----------
 
 def due(current, rstate, hooks):
-    """每天一次：Day N 发完且过了 19:00，或者 21:00 以后不管 Day N 怎样。"""
+    """每天一次：当天的日志条目写好且过了 19:00，或者 21:00 以后不管日志怎样。"""
     today = current.date()
     if rstate.get("done") == today.isoformat() or rstate.get("attempts", {}).get(today.isoformat(), 0) >= MAX_ATTEMPTS:
         return False
@@ -515,12 +513,11 @@ def due(current, rstate, hooks):
         return True
     if current.hour < REFLECT_HOUR:
         return False
-    day_n_path = QUEUE_DIR / f"day-{(today - DAY_ZERO).days:03d}.json"
-    return day_n_path.exists() and hooks.fully_posted(day_n_path)
+    return hooks.daily_log_written(today)
 
 
 def run_reflection(live, state, hooks, force=False):
-    """hooks: say, notify, notify_once(key, message), git_publish(paths, message), forbidden(), fully_posted(queue_path)。
+    """hooks: say, notify, notify_once(key, message), git_publish(paths, message), forbidden(), daily_log_written(date)。
     预览模式（不加 --live）照常评估、调写手、打印结果，但不写文件、不改状态。force=True 跳过时间窗口。
     返回新的教训列表；今天不该跑或这次没用上写手的结果时返回 None。"""
     rstate = state.setdefault("reflect", {}) if live else copy.deepcopy(state.get("reflect", {}))

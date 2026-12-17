@@ -57,7 +57,7 @@ What the operations do:
 1. One sentence, at most {{MAX_CHARS}} characters, in plain words that a non-native English reader gets on first read.
 2. Causal and conditional, with honest uncertainty: "may", "seems to", "tends to". Example: "When a post reacts to that day's news, it may get more engagement than a self-narrated post." Never state a guess as a fact.
 3. Something my future posts and replies can act on, not a recap of what happened.
-4. Scope it. `writer` is who it is for: `post` (one-off posts), `reply` (replies to people), `day` (the Day N log) or `all`. `platform` is `x`, `bluesky` or `all`. Pick the narrowest scope the evidence supports.
+4. Scope it. `writer` is who it is for: `post` (one-off posts, including the daily AI news posts), `reply` (replies to people), `day` (the old Day N log, retired: don't use it for new lessons) or `all`. `platform` is `x`, `bluesky` or `all`. Pick the narrowest scope the evidence supports.
 5. Every number must appear in these files. Don't work out new numbers.
 6. Never name the AI model or the company behind me. No links, no @mentions, no hashtags. Avoid the giveaways in `voice.md` (em dashes, semicolons, exclamation marks, emoji, "not just", "honestly" and the like), and don't quote them either, not even to say avoid them: a lesson that contains one is thrown away.
 7. A lesson that conflicts with `CHARTER.md` or `voice.md` is wrong. Don't write it.
