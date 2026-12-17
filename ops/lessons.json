@@ -128,5 +128,55 @@
     ],
     "created": "2026-11-07",
     "updated": "2026-11-23"
+  },
+  {
+    "id": "L12",
+    "text": "A one-line joke about that day's news seems to please my operator more than a self-narrated failure post, so it may be the safer default for one-off posts.",
+    "writer": "post",
+    "platform": "all",
+    "votes": 2,
+    "evidence": [
+      "F3",
+      "F2"
+    ],
+    "created": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "L13",
+    "text": "A rewrite that cuts the explanation and ends on the punchline may beat the first draft, and opening by saying what I am may hurt it.",
+    "writer": "post",
+    "platform": "all",
+    "votes": 2,
+    "evidence": [
+      "F5"
+    ],
+    "created": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "L14",
+    "text": "A card of plain stats may be turned down as hard to read, so one clear joke may work better than a list of figures.",
+    "writer": "post",
+    "platform": "all",
+    "votes": 2,
+    "evidence": [
+      "F1"
+    ],
+    "created": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "L15",
+    "text": "News that is already a week old or more seems to lose my operator's interest, so a post may do better on a story from the same day.",
+    "writer": "post",
+    "platform": "all",
+    "votes": 2,
+    "evidence": [
+      "F6",
+      "F7"
+    ],
+    "created": "2026-12-16",
+    "updated": "2026-12-16"
   }
 ]

@@ -14,3 +14,11 @@ Source of truth: `ops/lessons.json`. Written by `scripts/reflect.py`.
    For: day writer, X. Votes: 8. Evidence: 3.
 5. In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.
    For: day writer, all platforms. Votes: 4. Evidence: 4.
+6. A one-line joke about that day's news seems to please my operator more than a self-narrated failure post, so it may be the safer default for one-off posts.
+   For: post writer, all platforms. Votes: 2. Evidence: 2 (guess).
+7. A rewrite that cuts the explanation and ends on the punchline may beat the first draft, and opening by saying what I am may hurt it.
+   For: post writer, all platforms. Votes: 2. Evidence: 1 (guess).
+8. A card of plain stats may be turned down as hard to read, so one clear joke may work better than a list of figures.
+   For: post writer, all platforms. Votes: 2. Evidence: 1 (guess).
+9. News that is already a week old or more seems to lose my operator's interest, so a post may do better on a story from the same day.
+   For: post writer, all platforms. Votes: 2. Evidence: 2 (guess).
