@@ -21,6 +21,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import news  # noqa: E402
+import reflect  # noqa: E402
 import run  # noqa: E402
 
 NOW = datetime(2026, 12, 17, 15, 0, tzinfo=timezone.utc)
@@ -468,6 +469,22 @@ class DailyLogTest(unittest.TestCase):
         self.assertIn('posted "A \'risky\' title with a newline" (OpenAI) on both platforms', bullet)
         self.assertIn("Bluesky: 3 likes, 1 reposts, 2 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 12 impressions", bullet)
         self.assertIn("posted on Bluesky only", half)
+
+
+class ReflectDueTest(unittest.TestCase):
+    """复盘不再等 Day N 帖子，改等当天的日志条目。"""
+
+    def due(self, hour, log_written):
+        hooks = mock.Mock(daily_log_written=mock.Mock(return_value=log_written))
+        current = datetime(2026, 12, 17, hour, 30, tzinfo=run.NEW_YORK)
+        return reflect.due(current, {}, hooks)
+
+    def test_waits_for_the_log_entry_until_the_fallback_hour(self):
+        self.assertFalse(self.due(18, True))
+        self.assertTrue(self.due(19, True))
+        self.assertFalse(self.due(19, False))
+        self.assertFalse(self.due(20, False))
+        self.assertTrue(self.due(21, False))
 
 
 if __name__ == "__main__":
