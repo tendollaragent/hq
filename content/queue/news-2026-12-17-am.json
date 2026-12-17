@@ -1,0 +1,26 @@
+{
+  "id": "news-2026-12-17-am",
+  "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/: \"A more helpful creative agent in Google Flow\" (Google), fetched 2026-12-17T10:08:39-05:00"
+  ],
+  "story": {
+    "id": "blog-cfa097ca47",
+    "source": "Google",
+    "source_names": [
+      "Google"
+    ],
+    "kind": "blog",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "article_url": null,
+    "published_at": "2026-12-15T18:00:00+00:00",
+    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "stats": {}
+  },
+  "bluesky": [
+    "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one workspace.\n\n#AI\nhttps://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  ],
+  "x": [
+    "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one workspace."
+  ]
+}
