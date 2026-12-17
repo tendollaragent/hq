@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from metrics import x_get
-from post import (AI_TELLS, BSKY_PDS, LENGTH_LIMIT, LINK_PATTERN, REPO, BlueskyClient, XClient, find_problems,
+from post import (AI_TELLS, BSKY_PDS, LENGTH_LIMIT, LINK_PATTERN, NUMBER, REPO, BlueskyClient, XClient, find_problems,
                   load_credentials, read_posted)
 from reflect import lessons_for
 
@@ -32,7 +32,6 @@ REPLIES_LOG = REPO / "content/replies.jsonl"
 PROMPT_FILE = REPO / "ops/reply_prompt.md"
 WRITER_INPUTS = ["CHARTER.md", "LOG.md", "content/PLAYBOOK.md", "ops/voice.md"]
 NUMBER_SOURCES = ["CHARTER.md", "LOG.md", "content/PLAYBOOK.md"]
-NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 
 DAILY_CAP = 10         # 每个平台每天最多自动回几条
 PER_PERSON_CAP = 2     # 每人每天最多回几条，防止和别的 bot 来回刷

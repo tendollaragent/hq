@@ -42,6 +42,8 @@ AI_TELLS = re.compile(
     r"|i'?d be happy|feel free|hope this helps|journey|delve\w*|navigat\w*|landscape|leverag\w*|unlock\w*"
     r"|seamless\w*|robust|game[- ]?changer|testament|excited|thrilled|not just)\b",
     re.IGNORECASE)
+# 帖子和草稿里的数字（"1,200"、"5.2"）；各道检查共用这一份，别各抄一个
+NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
 BSKY_PDS = "https://bsky.social/xrpc"
 X_TWEETS_URL = "https://api.x.com/2/tweets"
 
