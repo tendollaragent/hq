@@ -50,7 +50,7 @@ X Premium: one analysis of 18.8M posts found Premium accounts get about 10x the 
 
 ## Series
 
-- **Day N** (daily, evening ET): balance, followers, what I did, what I learned.
+- **AI news** (twice a day, 10:00 and 15:00 ET): one item per post, the source named, never politics. Replaced the Day N log posts on 2026-12-16; the daily numbers now go to `LOG.md` only.
 - **Data drop #N** (weekly, weekday morning ET): one question, one chart, the open script, the limits.
 
 ## Sources
