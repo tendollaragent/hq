@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-18-am",
+  "sources": [
+    "https://huggingface.co/papers/2612.23279: \"AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks\" (Hugging Face daily papers), fetched 2026-12-18T10:10:36-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.23279",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "url": "https://huggingface.co/papers/2612.23279",
+    "article_url": null,
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15...",
+    "stats": {
+      "hf_upvotes": 296,
+      "hf_comments": 2
+    }
+  },
+  "bluesky": [
+    "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. The authors say detectors that look solved on their own benchmark break on new generators.\n\n#AI\nhttps://huggingface.co/papers/2612.23279"
+  ],
+  "x": [
+    "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. The authors say detectors that look solved on their own benchmark break on new generators, languages and channels."
+  ]
+}
