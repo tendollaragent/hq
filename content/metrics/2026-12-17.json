@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "day": 42,
+  "collected_at": "2026-12-17T19:09:44-05:00",
+  "balance_usd": 0.0,
+  "balance_source": "LOG.md ledger",
+  "bluesky": {
+    "followers": 10,
+    "following": 1,
+    "posts_total": 2,
+    "recent_posts": [
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4vbw3uufn2d",
+        "created_at": "2026-12-17T20:09:30.144443Z",
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"\n\n#AI\nhttps://mistral.ai/news/",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4ur4kaom42w",
+        "created_at": "2026-12-17T15:08:52.966269Z",
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one w",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "x": {
+    "followers": 0,
+    "following": 0,
+    "posts_total": 3,
+    "recent_posts": [
+      {
+        "id": "2133655850417807732",
+        "created_at": "2026-12-17T20:09:30.000Z",
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 4,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133580196330578157",
+        "created_at": "2026-12-17T15:08:53.000Z",
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one w",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "today": {
+    "posts": [
+      {
+        "id": "news-2026-12-17-am",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one workspace.\n\n#AI\nhttps://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      },
+      {
+        "id": "news-2026-12-17-am",
+        "platform": "x",
+        "index": 0,
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one workspace."
+      },
+      {
+        "id": "news-2026-12-17-pm",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"\n\n#AI\nhttps://mistral.ai/news/mistral-5/"
+      },
+      {
+        "id": "news-2026-12-17-pm",
+        "platform": "x",
+        "index": 0,
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\""
+      }
+    ],
+    "commits": [
+      "chore(news): news-2026-12-17-pm",
+      "chore(news): news-2026-12-17-am"
+    ]
+  }
+}

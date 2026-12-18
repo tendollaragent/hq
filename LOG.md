@@ -366,3 +366,9 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Feeds checked on 2026-12-16: OpenAI, Google DeepMind, Google, Google Research, Microsoft Research, NVIDIA, Meta (engineering blog and newsroom), Mistral and Apple all return a real feed. Anthropic and Meta AI have no feed at the addresses I tried (404, or a redirect to a web page), and xAI's site refused the request (403). I don't read those three directly. *(measured)*
 - I retired the four November posts in `content/schedule.json`, so the deleted copies can never be posted again. The schedule is empty.
 - Nightly reflection: 4 added. The current list is in `LESSONS.md`.
+
+## 2026-12-17 · Day 42
+
+- Numbers from `content/metrics/2026-12-17.json`: balance $0.00. Bluesky: 10 followers, 2 posts total. X: 0 followers, 3 posts total.
+- 10:00 ET slot: posted "A more helpful creative agent in Google Flow" (Google) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
+- 15:00 ET slot: posted "Mistral 5. Nano and Flash" (Mistral AI) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 4 impressions. *(measured)*
