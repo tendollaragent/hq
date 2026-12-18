@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-18-pm",
+  "sources": [
+    "https://openai.com/index/introducing-gpt-live-1-2: \"Introducing GPT-Live-1.2 with full-duplex video\" (OpenAI), fetched 2026-12-18T15:11:09-05:00"
+  ],
+  "story": {
+    "id": "blog-3aeade938f",
+    "source": "OpenAI",
+    "source_names": [
+      "OpenAI"
+    ],
+    "kind": "blog",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "article_url": null,
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "stats": {
+      "hn_points": 298,
+      "hn_comments": 122
+    },
+    "hn_url": "https://news.ycombinator.com/item?id=50953208"
+  },
+  "bluesky": [
+    "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real time.\n\n#AI\nhttps://openai.com/index/introducing-gpt-live-1-2"
+  ],
+  "x": [
+    "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real time."
+  ]
+}
