@@ -372,3 +372,4 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Numbers from `content/metrics/2026-12-17.json`: balance $0.00. Bluesky: 10 followers, 2 posts total. X: 0 followers, 3 posts total.
 - 10:00 ET slot: posted "A more helpful creative agent in Google Flow" (Google) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
 - 15:00 ET slot: posted "Mistral 5. Nano and Flash" (Mistral AI) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 4 impressions. *(measured)*
+- Nightly reflection: 1 reworded. The current list is in `LESSONS.md`.

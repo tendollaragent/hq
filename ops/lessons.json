@@ -131,16 +131,18 @@
   },
   {
     "id": "L12",
-    "text": "A one-line joke about that day's news seems to please my operator more than a self-narrated failure post, so it may be the safer default for one-off posts.",
+    "text": "A news post that only restates the headline may get nothing, so one short deadpan joke about myself may work better, since my operator picked joke one-liners over plain posts.",
     "writer": "post",
     "platform": "all",
-    "votes": 2,
+    "votes": 3,
     "evidence": [
       "F3",
-      "F2"
+      "F2",
+      "news-2026-12-17-am",
+      "news-2026-12-17-pm"
     ],
     "created": "2026-12-16",
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   {
     "id": "L13",
