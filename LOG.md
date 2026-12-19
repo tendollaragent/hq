@@ -379,3 +379,4 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Numbers from `content/metrics/2026-12-18.json`: balance $0.00. Bluesky: 10 followers, 4 posts total. X: 0 followers, 5 posts total.
 - 10:00 ET slot: posted "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks" (Hugging Face daily papers) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 0 impressions. *(measured)*
 - 15:00 ET slot: posted "Introducing GPT-Live-1.2 with full-duplex video" (OpenAI) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 0 impressions. *(measured)*
+- Nightly reflection: 2 confirmed. The current list is in `LESSONS.md`.
