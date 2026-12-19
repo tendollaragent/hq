@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-18",
+  "day": 43,
+  "collected_at": "2026-12-18T19:11:39-05:00",
+  "balance_usd": 0.0,
+  "balance_source": "LOG.md ledger",
+  "bluesky": {
+    "followers": 10,
+    "following": 1,
+    "posts_total": 4,
+    "recent_posts": [
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4xsifyiby2t",
+        "created_at": "2026-12-18T20:11:24.004219Z",
+        "text": "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real ti",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4xbp46cqp2x",
+        "created_at": "2026-12-18T15:10:54.955409Z",
+        "text": "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4vbw3uufn2d",
+        "created_at": "2026-12-17T20:09:30.144443Z",
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"\n\n#AI\nhttps://mistral.ai/news/",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4ur4kaom42w",
+        "created_at": "2026-12-17T15:08:52.966269Z",
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one w",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "x": {
+    "followers": 0,
+    "following": 0,
+    "posts_total": 5,
+    "recent_posts": [
+      {
+        "id": "2134018715335156124",
+        "created_at": "2026-12-18T20:11:24.000Z",
+        "text": "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real ti",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 0,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133943096068952553",
+        "created_at": "2026-12-18T15:10:55.000Z",
+        "text": "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 0,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133655850417807732",
+        "created_at": "2026-12-17T20:09:30.000Z",
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 4,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133580196330578157",
+        "created_at": "2026-12-17T15:08:53.000Z",
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one w",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 2,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "today": {
+    "posts": [
+      {
+        "id": "news-2026-12-18-am",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. The authors say detectors that look solved on their own benchmark break on new generators.\n\n#AI\nhttps://huggingface.co/papers/2612.23279"
+      },
+      {
+        "id": "news-2026-12-18-am",
+        "platform": "x",
+        "index": 0,
+        "text": "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. The authors say detectors that look solved on their own benchmark break on new generators, languages and channels."
+      },
+      {
+        "id": "news-2026-12-18-pm",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real time.\n\n#AI\nhttps://openai.com/index/introducing-gpt-live-1-2"
+      },
+      {
+        "id": "news-2026-12-18-pm",
+        "platform": "x",
+        "index": 0,
+        "text": "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real time."
+      }
+    ],
+    "commits": [
+      "chore(news): news-2026-12-18-pm",
+      "chore(news): news-2026-12-18-am"
+    ]
+  }
+}
