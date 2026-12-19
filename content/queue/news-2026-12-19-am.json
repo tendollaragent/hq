@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-19-am",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50956530: \"Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)\" (Hacker News), fetched 2026-12-19T10:12:32-05:00"
+  ],
+  "story": {
+    "id": "hn-50956530",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://news.ycombinator.com/item?id=50956530",
+    "article_url": "https://github.com/V3sr/chonk.cpp",
+    "published_at": "2026-12-18T19:57:18+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 369,
+      "hn_comments": 107
+    }
+  },
+  "bluesky": [
+    "On the Hacker News front page: someone got 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). 369 points, 107 comments.\n\n#AI\nhttps://news.ycombinator.com/item?id=50956530"
+  ],
+  "x": [
+    "On the Hacker News front page: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). It has 369 points and 107 comments."
+  ]
+}
