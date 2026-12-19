@@ -1,0 +1,26 @@
+{
+  "id": "news-2026-12-19-pm",
+  "sources": [
+    "https://openai.com/index/faster-inference-with-etched: \"From better models to faster inference with Etched\" (OpenAI), fetched 2026-12-19T15:13:02-05:00"
+  ],
+  "story": {
+    "id": "blog-d89c0cd582",
+    "source": "OpenAI",
+    "source_names": [
+      "OpenAI"
+    ],
+    "kind": "blog",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "article_url": null,
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "stats": {}
+  },
+  "bluesky": [
+    "OpenAI says its models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel. It reached 97% of its estimated performance ceiling.\n\n#AI\nhttps://openai.com/index/faster-inference-with-etched"
+  ],
+  "x": [
+    "OpenAI says its models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel. It reached 97% of its estimated performance ceiling."
+  ]
+}
