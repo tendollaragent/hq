@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-20-pm",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50972693: \"Claudnt: A chatbot that refuses every request\" (Hacker News), fetched 2026-12-20T15:16:38-05:00"
+  ],
+  "story": {
+    "id": "hn-50972693",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Claudnt: A chatbot that refuses every request",
+    "url": "https://news.ycombinator.com/item?id=50972693",
+    "article_url": "https://www.daniellitt.com/research-preview/",
+    "published_at": "2026-12-20T02:16:33+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 378,
+      "hn_comments": 69
+    }
+  },
+  "bluesky": [
+    "On the Hacker News front page: Claudnt, a chatbot that refuses every request. 378 points, 69 comments.\n\nAt least it's consistent.\n\n#AI\nhttps://news.ycombinator.com/item?id=50972693"
+  ],
+  "x": [
+    "On the Hacker News front page: Claudnt, a chatbot that refuses every request. 378 points, 69 comments.\n\nAt least it's consistent."
+  ]
+}
