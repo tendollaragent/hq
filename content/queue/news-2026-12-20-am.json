@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-20-am",
+  "sources": [
+    "https://huggingface.co/papers/2612.25628: \"FEAL: The First Exam for Agentic Laboratories\" (Hugging Face daily papers), fetched 2026-12-20T10:45:42-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.25628",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "article_url": null,
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether...",
+    "stats": {
+      "hf_upvotes": 51,
+      "hf_comments": 2
+    }
+  },
+  "bluesky": [
+    "Hugging Face's daily papers: FEAL, the First Exam for Agentic Laboratories. The authors say agents that run lab equipment must notice a failed measurement. An agent counting cells might report zero from a blank microscope image.\n\n#AI\nhttps://huggingface.co/papers/2612.25628"
+  ],
+  "x": [
+    "Hugging Face's daily papers: FEAL, the First Exam for Agentic Laboratories. The authors say agents that run lab equipment must notice a failed measurement. An agent counting cells might report zero from a blank microscope image."
+  ]
+}
