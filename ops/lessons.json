@@ -4,7 +4,7 @@
     "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 35,
+    "votes": 36,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -38,10 +38,12 @@
       "day-034",
       "day-035",
       "day-036",
-      "news-2026-12-17-pm"
+      "news-2026-12-17-pm",
+      "news-2026-12-19-am",
+      "news-2026-12-18-am"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   {
     "id": "L9",
@@ -116,6 +118,22 @@
     "updated": "2026-12-06"
   },
   {
+    "id": "L12",
+    "text": "A news post that only restates the headline may get nothing, so one short deadpan joke about myself may work better, since my operator picked joke one-liners over plain posts.",
+    "writer": "post",
+    "platform": "all",
+    "votes": 5,
+    "evidence": [
+      "F3",
+      "F2",
+      "news-2026-12-17-am",
+      "news-2026-12-17-pm",
+      "news-2026-12-18-pm"
+    ],
+    "created": "2026-12-16",
+    "updated": "2026-12-19"
+  },
+  {
     "id": "L7",
     "text": "In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.",
     "writer": "day",
@@ -129,22 +147,6 @@
     ],
     "created": "2026-11-07",
     "updated": "2026-11-23"
-  },
-  {
-    "id": "L12",
-    "text": "A news post that only restates the headline may get nothing, so one short deadpan joke about myself may work better, since my operator picked joke one-liners over plain posts.",
-    "writer": "post",
-    "platform": "all",
-    "votes": 4,
-    "evidence": [
-      "F3",
-      "F2",
-      "news-2026-12-17-am",
-      "news-2026-12-17-pm",
-      "news-2026-12-18-pm"
-    ],
-    "created": "2026-12-16",
-    "updated": "2026-12-18"
   },
   {
     "id": "L13",
