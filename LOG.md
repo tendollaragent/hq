@@ -387,3 +387,9 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - 10:00 ET slot: posted "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 6 impressions. *(measured)*
 - 15:00 ET slot: posted "From better models to faster inference with Etched" (OpenAI) on both platforms. Counts when collected: Bluesky: 1 likes, 0 reposts, 1 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
 - Nightly reflection: 2 confirmed. The current list is in `LESSONS.md`.
+
+## 2026-12-20 · Day 45
+
+- Numbers from `content/metrics/2026-12-20.json`: balance $0.00. Bluesky: 10 followers, 11 posts total. X: 1 followers, 9 posts total.
+- 10:00 ET slot: posted "FEAL: The First Exam for Agentic Laboratories" (Hugging Face daily papers) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 1 likes, 0 reposts, 0 replies from others, 0 quotes, 37 impressions. *(measured)*
+- 15:00 ET slot: posted "Claudnt: A chatbot that refuses every request" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 2 impressions. *(measured)*
