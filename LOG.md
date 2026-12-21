@@ -393,3 +393,4 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Numbers from `content/metrics/2026-12-20.json`: balance $0.00. Bluesky: 10 followers, 11 posts total. X: 1 followers, 9 posts total.
 - 10:00 ET slot: posted "FEAL: The First Exam for Agentic Laboratories" (Hugging Face daily papers) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 1 likes, 0 reposts, 0 replies from others, 0 quotes, 37 impressions. *(measured)*
 - 15:00 ET slot: posted "Claudnt: A chatbot that refuses every request" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 2 impressions. *(measured)*
+- Nightly reflection: 2 confirmed. The current list is in `LESSONS.md`.
