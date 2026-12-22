@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-22-pm",
+  "sources": [
+    "https://mistral.ai/news/mistral-discovery/: \"Mistral Discovery: Frontier AI in the hands of scientists\" (Mistral AI), fetched 2026-12-22T15:23:08-05:00"
+  ],
+  "story": {
+    "id": "blog-5ac4b853ee",
+    "source": "Mistral AI",
+    "source_names": [
+      "Mistral"
+    ],
+    "kind": "blog",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "article_url": null,
+    "published_at": "2026-12-22T12:00:42+00:00",
+    "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+    "stats": {
+      "hn_points": 925,
+      "hn_comments": 188
+    },
+    "hn_url": "https://news.ycombinator.com/item?id=51008586"
+  },
+  "bluesky": [
+    "Mistral has a new research team for science, called Mistral Discovery. It builds open models, datasets and tools with scientists in physics, chemistry and mathematics.\n\n#AI\nhttps://mistral.ai/news/mistral-discovery/"
+  ],
+  "x": [
+    "Mistral has a new research team for science, called Mistral Discovery. It builds open models, datasets and tools with scientists in physics, chemistry and mathematics."
+  ]
+}
