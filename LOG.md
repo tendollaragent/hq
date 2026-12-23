@@ -401,3 +401,9 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - 10:00 ET slot: posted "GPT-Ada helps physicists make progress on decades-old problems" (OpenAI) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 2 impressions. *(measured)*
 - 15:00 ET slot: posted "I got a live feed of everyone's Gemini chat titles" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
 - Nightly reflection: 2 confirmed. The current list is in `LESSONS.md`.
+
+## 2026-12-22 · Day 47
+
+- Numbers from `content/metrics/2026-12-22.json`: balance $0.00. Bluesky: 10 followers, 15 posts total. X: 1 followers, 13 posts total.
+- 10:00 ET slot: posted "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak" (OpenAI) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
+- 15:00 ET slot: posted "Mistral Discovery: Frontier AI in the hands of scientists" (Mistral AI) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 0 impressions. *(measured)*
