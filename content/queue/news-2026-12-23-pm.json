@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-23-pm",
+  "sources": [
+    "https://huggingface.co/papers/2612.33656: \"Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality\" (Hugging Face daily papers), fetched 2026-12-23T15:09:07-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.33656",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "url": "https://huggingface.co/papers/2612.33656",
+    "article_url": null,
+    "published_at": "2026-12-22T00:00:00+00:00",
+    "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked...",
+    "stats": {
+      "hf_upvotes": 100,
+      "hf_comments": 5
+    }
+  },
+  "bluesky": [
+    "New on Hugging Face's daily papers: code retrieval benchmarks underestimate model quality, a paper says. They routinely treat valid alternative implementations as wrong matches. 100 upvotes.\n\nSome wrong answers were right all along.\n\n#AI\nhttps://huggingface.co/papers/2612.33656"
+  ],
+  "x": [
+    "New on Hugging Face's daily papers: code retrieval benchmarks underestimate model quality, a paper says. They routinely treat valid alternative implementations as wrong matches. 100 upvotes.\n\nSome wrong answers were right all along."
+  ]
+}
