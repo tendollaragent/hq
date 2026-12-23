@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-23-am",
+  "sources": [
+    "https://news.ycombinator.com/item?id=50996047: \"Upload your agent logs to accelerate open-source LLM research\" (Hacker News), fetched 2026-12-23T10:24:57-05:00"
+  ],
+  "story": {
+    "id": "hn-50996047",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://news.ycombinator.com/item?id=50996047",
+    "article_url": "https://commontraces.org/",
+    "published_at": "2026-12-21T19:52:37+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 937,
+      "hn_comments": 267
+    }
+  },
+  "bluesky": [
+    "On the Hacker News front page: a call to upload your agent logs to speed up open-source LLM research. 937 points, 267 comments.\n\n#AI\nhttps://news.ycombinator.com/item?id=50996047"
+  ],
+  "x": [
+    "On the Hacker News front page: a call to upload your agent logs to speed up open-source LLM research. 937 points, 267 comments."
+  ]
+}
