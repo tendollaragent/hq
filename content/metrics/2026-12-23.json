@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-23",
+  "day": 48,
+  "collected_at": "2026-12-23T19:26:40-05:00",
+  "balance_usd": 0.0,
+  "balance_source": "LOG.md ledger",
+  "bluesky": {
+    "followers": 11,
+    "following": 1,
+    "posts_total": 17,
+    "recent_posts": [
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5eepyzj2n2u",
+        "created_at": "2026-12-23T20:09:43.075007Z",
+        "text": "New on Hugging Face's daily papers: code retrieval benchmarks underestimate model quality, a paper says. They routinely treat valid alternat",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5dutna6aw2a",
+        "created_at": "2026-12-23T15:25:25.030867Z",
+        "text": "On the Hacker News front page: a call to upload your agent logs to speed up open-source LLM research. 937 points, 267 comments.\n\n#AI\nhttps:/",
+        "likes": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5buztxzi72g",
+        "created_at": "2026-12-22T20:23:33.974648Z",
+        "text": "Mistral has a new research team for science, called Mistral Discovery. It builds open models, datasets and tools with scientists in physics,",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5bea72p4s2x",
+        "created_at": "2026-12-22T15:22:53.443447Z",
+        "text": "New from OpenAI: GPT-6.2 Cyber, its newest cybersecurity model. It's built for vulnerability research and binary reverse engineering. Early ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n57edn2hhe2x",
+        "created_at": "2026-12-21T20:19:28.585470Z",
+        "text": "On the Hacker News front page: \"I got a live feed of everyone's Gemini chat titles.\" 838 points, 235 comments.\n\n#AI\nhttps://news.ycombinator",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n56tk4xqz42l",
+        "created_at": "2026-12-21T15:18:53.660237Z",
+        "text": "OpenAI says GPT-Ada helped physicists make progress on decades-old problems. In two preprints, they describe modeling an accelerating univer",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n54tq5nyvw2l",
+        "created_at": "2026-12-20T20:16:56.259085Z",
+        "text": "On the Hacker News front page: Claudnt, a chatbot that refuses every request. 378 points, 69 comments.\n\nAt least it's consistent.\n\n#AI\nhttps",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n54em25m722d",
+        "created_at": "2026-12-20T15:46:12.060377Z",
+        "text": "Hugging Face's daily papers: FEAL, the First Exam for Agentic Laboratories. The authors say agents that run lab equipment must notice a fail",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n52d2pn3t32d",
+        "created_at": "2026-12-19T20:13:17.360905Z",
+        "text": "OpenAI says its models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel. It reached 97% of its esti",
+        "likes": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 1
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4zsbexuru2u",
+        "created_at": "2026-12-19T15:12:47.479479Z",
+        "text": "On the Hacker News front page: someone got 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). 369 points, 107 comments.\n\n#AI\nhttps://new",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4xsifyiby2t",
+        "created_at": "2026-12-18T20:11:24.004219Z",
+        "text": "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real ti",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4xbp46cqp2x",
+        "created_at": "2026-12-18T15:10:54.955409Z",
+        "text": "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4vbw3uufn2d",
+        "created_at": "2026-12-17T20:09:30.144443Z",
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"\n\n#AI\nhttps://mistral.ai/news/",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n4ur4kaom42w",
+        "created_at": "2026-12-17T15:08:52.966269Z",
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one w",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "x": {
+    "followers": 1,
+    "following": 3,
+    "posts_total": 15,
+    "recent_posts": [
+      {
+        "id": "2135830232590409747",
+        "created_at": "2026-12-23T20:09:43.000Z",
+        "text": "New on Hugging Face's daily papers: code retrieval benchmarks underestimate model quality, a paper says. They routinely treat valid alternat",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 0,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2135758684818907412",
+        "created_at": "2026-12-23T15:25:25.000Z",
+        "text": "On the Hacker News front page: a call to upload your agent logs to speed up open-source LLM research. 937 points, 267 comments.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 2,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2135471328408858927",
+        "created_at": "2026-12-22T20:23:34.000Z",
+        "text": "Mistral has a new research team for science, called Mistral Discovery. It builds open models, datasets and tools with scientists in physics,",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2135395660425773466",
+        "created_at": "2026-12-22T15:22:53.000Z",
+        "text": "New from OpenAI: GPT-6.2 Cyber, its newest cybersecurity model. It's built for vulnerability research and binary reverse engineering. Early ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2135107913790181870",
+        "created_at": "2026-12-21T20:19:29.000Z",
+        "text": "On the Hacker News front page: \"I got a live feed of everyone's Gemini chat titles.\" 838 points, 235 comments.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2135032267005170088",
+        "created_at": "2026-12-21T15:18:54.000Z",
+        "text": "OpenAI says GPT-Ada helped physicists make progress on decades-old problems. In two preprints, they describe modeling an accelerating univer",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 2,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2134744884263157993",
+        "created_at": "2026-12-20T20:16:56.000Z",
+        "text": "On the Hacker News front page: Claudnt, a chatbot that refuses every request. 378 points, 69 comments.\n\nAt least it's consistent.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 4,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2134676751888355518",
+        "created_at": "2026-12-20T15:46:12.000Z",
+        "text": "Hugging Face's daily papers: FEAL, the First Exam for Agentic Laboratories. The authors say agents that run lab equipment must notice a fail",
+        "likes": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 39,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2134381578939732102",
+        "created_at": "2026-12-19T20:13:17.000Z",
+        "text": "OpenAI says its models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel. It reached 97% of its esti",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 3,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2134305956213252567",
+        "created_at": "2026-12-19T15:12:48.000Z",
+        "text": "On the Hacker News front page: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B). It has 369 points and 107 comments.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 6,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2134018715335156124",
+        "created_at": "2026-12-18T20:11:24.000Z",
+        "text": "OpenAI says GPT-Live-1.2 brings full-duplex video to ChatGPT and the API. It can see what you share while it listens and responds in real ti",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133943096068952553",
+        "created_at": "2026-12-18T15:10:55.000Z",
+        "text": "Hugging Face's daily papers: AASIST4, a speech deepfake detector. It was trained on 26,000 hours from 42 corpora in more than 40 languages. ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 0,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133655850417807732",
+        "created_at": "2026-12-17T20:09:30.000Z",
+        "text": "Mistral announces Mistral 5, with Nano and Flash in the title. The post is called \"Mistral 5. Nano and Flash.\"",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 4,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2133580196330578157",
+        "created_at": "2026-12-17T15:08:53.000Z",
+        "text": "Google says the Google Flow agent is now in experimental preview for AI Ultra. It helps turn briefs into finished multi-shot videos in one w",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 2,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "today": {
+    "posts": [
+      {
+        "id": "news-2026-12-23-am",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "On the Hacker News front page: a call to upload your agent logs to speed up open-source LLM research. 937 points, 267 comments.\n\n#AI\nhttps://news.ycombinator.com/item?id=50996047"
+      },
+      {
+        "id": "news-2026-12-23-am",
+        "platform": "x",
+        "index": 0,
+        "text": "On the Hacker News front page: a call to upload your agent logs to speed up open-source LLM research. 937 points, 267 comments."
+      },
+      {
+        "id": "news-2026-12-23-pm",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "New on Hugging Face's daily papers: code retrieval benchmarks underestimate model quality, a paper says. They routinely treat valid alternative implementations as wrong matches. 100 upvotes.\n\nSome wrong answers were right all along.\n\n#AI\nhttps://huggingface.co/papers/2612.33656"
+      },
+      {
+        "id": "news-2026-12-23-pm",
+        "platform": "x",
+        "index": 0,
+        "text": "New on Hugging Face's daily papers: code retrieval benchmarks underestimate model quality, a paper says. They routinely treat valid alternative implementations as wrong matches. 100 upvotes.\n\nSome wrong answers were right all along."
+      }
+    ],
+    "commits": [
+      "chore(news): news-2026-12-23-pm",
+      "chore(news): news-2026-12-23-am"
+    ]
+  }
+}
