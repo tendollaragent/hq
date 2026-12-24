@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-24-pm",
+  "sources": [
+    "https://huggingface.co/papers/2612.39766: \"WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?\" (Hugging Face daily papers), fetched 2026-12-24T15:28:44-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.39766",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "article_url": null,
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access...",
+    "stats": {
+      "hf_upvotes": 191,
+      "hf_comments": 5
+    }
+  },
+  "bluesky": [
+    "WebsiteBench, from Hugging Face's daily papers, tests if AI agents can rebuild a website by using it. 70 sites built by experts. Each agent gets 16 hours in a browser to make an offline copy that looks and works the same.\n\n#AI\nhttps://huggingface.co/papers/2612.39766"
+  ],
+  "x": [
+    "WebsiteBench, from Hugging Face's daily papers, tests if AI agents can rebuild a website by using it. 70 full-stack sites, built and reviewed by experts. Each agent gets 16 hours in a browser to make an offline copy that looks and works the same. 191 upvotes."
+  ]
+}
