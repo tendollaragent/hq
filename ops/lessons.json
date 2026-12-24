@@ -4,7 +4,7 @@
     "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 39,
+    "votes": 40,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -42,10 +42,12 @@
       "news-2026-12-19-am",
       "news-2026-12-18-am",
       "news-2026-12-22-am",
-      "news-2026-12-22-pm"
+      "news-2026-12-22-pm",
+      "news-2026-12-23-am",
+      "news-2026-12-23-pm"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   {
     "id": "L9",
@@ -142,7 +144,7 @@
     "text": "In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.",
     "writer": "day",
     "platform": "all",
-    "votes": 3,
+    "votes": 2,
     "evidence": [
       "day-002",
       "001-intro",
