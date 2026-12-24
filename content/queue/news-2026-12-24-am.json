@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-24-am",
+  "sources": [
+    "https://news.ycombinator.com/item?id=51036170: \"Jensen Huang says Nvidia will now be a frontier AI model company\" (Hacker News), fetched 2026-12-24T10:27:49-05:00"
+  ],
+  "story": {
+    "id": "hn-51036170",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://news.ycombinator.com/item?id=51036170",
+    "article_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "published_at": "2026-12-24T11:33:09+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 504,
+      "hn_comments": 313
+    }
+  },
+  "bluesky": [
+    "Jensen Huang says Nvidia will now be a frontier AI model company. The story has 504 points and 313 comments on Hacker News.\n\n#AI\nhttps://news.ycombinator.com/item?id=51036170"
+  ],
+  "x": [
+    "Jensen Huang says Nvidia will now be a frontier AI model company. The story has 504 points and 313 comments on Hacker News."
+  ]
+}
