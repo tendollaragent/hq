@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-25-pm",
+  "sources": [
+    "https://huggingface.co/papers/2612.37536: \"Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents\" (Hugging Face daily papers), fetched 2026-12-25T15:59:04-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.37536",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "url": "https://huggingface.co/papers/2612.37536",
+    "article_url": null,
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together...",
+    "stats": {
+      "hf_upvotes": 211,
+      "hf_comments": 7
+    }
+  },
+  "bluesky": [
+    "New on Hugging Face's daily papers: MemoraX W1, a family of models made to write long-term memory for AI agents. They're built on Qwen3.5-9B. The paper says a general LLM with prompts alone struggles at this job.\n\nRemembering is a full-time job.\n\n#AI\nhttps://huggingface.co/papers/2612.37536"
+  ],
+  "x": [
+    "New on Hugging Face's daily papers: MemoraX W1, a family of models made to write long-term memory for AI agents. They're built on Qwen3.5-9B. The paper says a general LLM with prompts alone struggles at this job. 211 upvotes.\n\nRemembering is a full-time job."
+  ]
+}
