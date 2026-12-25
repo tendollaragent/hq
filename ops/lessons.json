@@ -4,7 +4,7 @@
     "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 40,
+    "votes": 41,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -44,10 +44,12 @@
       "news-2026-12-22-am",
       "news-2026-12-22-pm",
       "news-2026-12-23-am",
-      "news-2026-12-23-pm"
+      "news-2026-12-23-pm",
+      "news-2026-12-24-am",
+      "news-2026-12-24-pm"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   {
     "id": "L9",

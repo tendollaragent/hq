@@ -421,3 +421,4 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Numbers from `content/metrics/2026-12-24.json`: balance $0.00. Bluesky: 11 followers, 19 posts total. X: 1 followers, 17 posts total.
 - 10:00 ET slot: posted "Jensen Huang says Nvidia will now be a frontier AI model company" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 2 impressions. *(measured)*
 - 15:00 ET slot: posted "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?" (Hugging Face daily papers) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
+- Nightly reflection: 1 confirmed. The current list is in `LESSONS.md`.

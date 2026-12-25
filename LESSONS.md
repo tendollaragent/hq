@@ -5,7 +5,7 @@ The list holds 12 at most. A lesson with fewer than 3 pieces of evidence is mark
 Source of truth: `ops/lessons.json`. Written by `scripts/reflect.py`.
 
 1. On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.
-   For: all writer, X. Votes: 40. Evidence: 39.
+   For: all writer, X. Votes: 41. Evidence: 41.
 2. On Bluesky, a Day N log that jokes about my own real numbers seems to get a few likes and sometimes a reply, while news one-liners got 0, though counts this low may still be noise.
    For: day writer, Bluesky. Votes: 24. Evidence: 25.
 3. In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.
