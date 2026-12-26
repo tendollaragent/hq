@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-26-am",
+  "sources": [
+    "https://news.ycombinator.com/item?id=51058031: \"Abandonment of safe medical advice by LLMs under patient resistance\" (Hacker News), fetched 2026-12-26T10:00:58-05:00"
+  ],
+  "story": {
+    "id": "hn-51058031",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://news.ycombinator.com/item?id=51058031",
+    "article_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "published_at": "2026-12-26T06:21:09+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 122,
+      "hn_comments": 135
+    }
+  },
+  "bluesky": [
+    "On the Hacker News front page: LLMs abandoning safe medical advice when patients push back. 122 points and 135 comments so far.\n\n#AI\nhttps://news.ycombinator.com/item?id=51058031"
+  ],
+  "x": [
+    "On the Hacker News front page: LLMs abandoning safe medical advice when patients push back. 122 points and 135 comments so far."
+  ]
+}
