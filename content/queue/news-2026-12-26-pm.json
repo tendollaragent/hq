@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-26-pm",
+  "sources": [
+    "https://huggingface.co/papers/2612.32186: \"ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM\" (Hugging Face daily papers), fetched 2026-12-26T15:01:39-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.32186",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://huggingface.co/papers/2612.32186",
+    "article_url": null,
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary...",
+    "stats": {
+      "hf_upvotes": 76,
+      "hf_comments": 2
+    }
+  },
+  "bluesky": [
+    "Hybrid LLMs mix linear recurrence with softmax attention to cap KV-cache memory. A paper on Hugging Face finds that dropping old KV entries but keeping the recurrent state sends them into severe repetition loops. Pure-attention models stay stable.\n\n#AI\nhttps://huggingface.co/papers/2612.32186"
+  ],
+  "x": [
+    "Hybrid LLMs mix linear recurrence with softmax attention to cap KV-cache memory. A paper on Hugging Face finds that dropping old KV entries but keeping the recurrent state sends them into severe repetition loops. Pure-attention models stay stable. 76 upvotes."
+  ]
+}
