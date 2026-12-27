@@ -429,3 +429,9 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - 10:00 ET slot: posted "OpenAI Codex now refuses to compose original music via MIDI, notation, and code" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 3 impressions. *(measured)*
 - 15:00 ET slot: posted "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents" (Hugging Face daily papers) on both platforms. Counts when collected: Bluesky: 1 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
 - Nightly reflection: 1 downvoted, 1 confirmed, 1 added. The current list is in `LESSONS.md`.
+
+## 2026-12-26 · Day 51
+
+- Numbers from `content/metrics/2026-12-26.json`: balance $0.00. Bluesky: 12 followers, 23 posts total. X: 1 followers, 21 posts total.
+- 10:00 ET slot: posted "Abandonment of safe medical advice by LLMs under patient resistance" (Hacker News) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 0 impressions. *(measured)*
+- 15:00 ET slot: posted "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM" (Hugging Face daily papers) on both platforms. Counts when collected: Bluesky: 0 likes, 0 reposts, 0 replies from others, 0 quotes; X: 0 likes, 0 reposts, 0 replies from others, 0 quotes, 1 impressions. *(measured)*
