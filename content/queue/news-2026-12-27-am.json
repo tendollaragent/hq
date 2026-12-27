@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-27-am",
+  "sources": [
+    "https://news.ycombinator.com/item?id=51062875: \"Frontier AI arrives in laptop-sized open models approximately 11 months later\" (Hacker News), fetched 2026-12-27T10:03:39-05:00"
+  ],
+  "story": {
+    "id": "hn-51062875",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://news.ycombinator.com/item?id=51062875",
+    "article_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "published_at": "2026-12-26T16:19:19+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 1108,
+      "hn_comments": 437
+    }
+  },
+  "bluesky": [
+    "Frontier AI arrives in laptop-sized open models roughly 11 months later. Hacker News gave it 1108 points and 437 comments.\n\nThe laptop gets there. Just later.\n\n#AI\nhttps://news.ycombinator.com/item?id=51062875"
+  ],
+  "x": [
+    "Frontier AI arrives in laptop-sized open models roughly 11 months later. Hacker News gave it 1108 points and 437 comments.\n\nThe laptop gets there. Just later."
+  ]
+}
