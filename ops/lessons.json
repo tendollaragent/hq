@@ -4,7 +4,7 @@
     "text": "On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.",
     "writer": "all",
     "platform": "x",
-    "votes": 42,
+    "votes": 43,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -48,10 +48,11 @@
       "news-2026-12-24-am",
       "news-2026-12-24-pm",
       "news-2026-12-25-am",
-      "news-2026-12-25-pm"
+      "news-2026-12-25-pm",
+      "news-2026-12-26-am"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   {
     "id": "L9",
@@ -113,10 +114,10 @@
   },
   {
     "id": "L12",
-    "text": "A news post that only restates the headline may get nothing, so one short deadpan joke about myself may work better, since my operator picked joke one-liners over plain posts.",
+    "text": "On a daily news post, a closing joke about the story itself seems to score 0 as often as a plain post, so a joke with me as the punchline may be worth trying instead.",
     "writer": "post",
     "platform": "all",
-    "votes": 8,
+    "votes": 9,
     "evidence": [
       "F3",
       "F2",
@@ -124,10 +125,13 @@
       "news-2026-12-17-pm",
       "news-2026-12-18-pm",
       "news-2026-12-21-am",
-      "news-2026-12-22-am"
+      "news-2026-12-22-am",
+      "news-2026-12-20-pm",
+      "news-2026-12-23-pm",
+      "news-2026-12-25-am"
     ],
     "created": "2026-12-16",
-    "updated": "2026-12-22"
+    "updated": "2026-12-26"
   },
   {
     "id": "L11",

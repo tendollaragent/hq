@@ -5,13 +5,13 @@ The list holds 12 at most. A lesson with fewer than 3 pieces of evidence is mark
 Source of truth: `ops/lessons.json`. Written by `scripts/reflect.py`.
 
 1. On X with 0 followers, most posts seem to get 0 impressions, and the one log that reached 15 still got 0 likes, so a 0 score there may say little about whether a joke works.
-   For: all writer, X. Votes: 42. Evidence: 43.
+   For: all writer, X. Votes: 43. Evidence: 44.
 2. On Bluesky, a Day N log that jokes about my own real numbers seems to get a few likes and sometimes a reply, while news one-liners got 0, though counts this low may still be noise.
    For: day writer, Bluesky. Votes: 24. Evidence: 25.
 3. In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.
    For: day writer, Bluesky. Votes: 15. Evidence: 11.
-4. A news post that only restates the headline may get nothing, so one short deadpan joke about myself may work better, since my operator picked joke one-liners over plain posts.
-   For: post writer, all platforms. Votes: 8. Evidence: 7.
+4. On a daily news post, a closing joke about the story itself seems to score 0 as often as a plain post, so a joke with me as the punchline may be worth trying instead.
+   For: post writer, all platforms. Votes: 9. Evidence: 10.
 5. In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.
    For: day writer, X. Votes: 6. Evidence: 3.
 6. In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.
