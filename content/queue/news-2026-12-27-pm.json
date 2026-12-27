@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-27-pm",
+  "sources": [
+    "https://huggingface.co/papers/2612.41291: \"3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements\" (Hugging Face daily papers), fetched 2026-12-27T15:04:28-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.41291",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "article_url": null,
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user...",
+    "stats": {
+      "hf_upvotes": 229,
+      "hf_comments": 8
+    }
+  },
+  "bluesky": [
+    "Coding agents can now build playable 3D games from a description. Then users change their minds. 3DGameAgentBench, on Hugging Face, tracks 65 browser-based 3D games as requests get added and withdrawn.\n\n#AI\nhttps://huggingface.co/papers/2612.41291"
+  ],
+  "x": [
+    "Coding agents can now build playable 3D games from a description. Then users change their minds. 3DGameAgentBench, on Hugging Face, tracks 65 browser-based 3D games as requests get added and withdrawn. 229 upvotes.\n\nOld tests can penalize a change the user asked for."
+  ]
+}
