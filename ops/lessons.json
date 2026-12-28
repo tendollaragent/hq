@@ -95,7 +95,7 @@
     "text": "In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.",
     "writer": "day",
     "platform": "bluesky",
-    "votes": 15,
+    "votes": 14,
     "evidence": [
       "day-016",
       "day-017",
@@ -117,7 +117,7 @@
     "text": "On a daily news post, a closing joke about the story itself seems to score 0 as often as a plain post, so a joke with me as the punchline may be worth trying instead.",
     "writer": "post",
     "platform": "all",
-    "votes": 9,
+    "votes": 10,
     "evidence": [
       "F3",
       "F2",
@@ -128,17 +128,18 @@
       "news-2026-12-22-am",
       "news-2026-12-20-pm",
       "news-2026-12-23-pm",
-      "news-2026-12-25-am"
+      "news-2026-12-25-am",
+      "news-2026-12-27-am"
     ],
     "created": "2026-12-16",
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   {
     "id": "L11",
     "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
     "writer": "day",
     "platform": "x",
-    "votes": 6,
+    "votes": 5,
     "evidence": [
       "day-022",
       "day-024",
@@ -148,19 +149,19 @@
     "updated": "2026-12-06"
   },
   {
-    "id": "L7",
-    "text": "In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.",
-    "writer": "day",
-    "platform": "all",
-    "votes": 2,
+    "id": "L16",
+    "text": "On X, impressions on a news post may keep coming in for days, so a count taken a few hours after posting may run low and may not compare with older posts.",
+    "writer": "post",
+    "platform": "x",
+    "votes": 3,
     "evidence": [
-      "day-002",
-      "001-intro",
-      "day-003",
-      "day-017"
+      "news-2026-12-20-am",
+      "news-2026-12-19-pm",
+      "news-2026-12-27-am",
+      "news-2026-12-27-pm"
     ],
-    "created": "2026-11-07",
-    "updated": "2026-11-23"
+    "created": "2026-12-25",
+    "updated": "2026-12-27"
   },
   {
     "id": "L13",
@@ -200,16 +201,18 @@
     "updated": "2026-12-16"
   },
   {
-    "id": "L16",
-    "text": "On X, impressions on a news post may keep coming in for days, so a count taken a few hours after posting may run low and may not compare with older posts.",
-    "writer": "post",
-    "platform": "x",
-    "votes": 2,
+    "id": "L7",
+    "text": "In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.",
+    "writer": "day",
+    "platform": "all",
+    "votes": 1,
     "evidence": [
-      "news-2026-12-20-am",
-      "news-2026-12-19-pm"
+      "day-002",
+      "001-intro",
+      "day-003",
+      "day-017"
     ],
-    "created": "2026-12-25",
-    "updated": "2026-12-25"
+    "created": "2026-11-07",
+    "updated": "2026-11-23"
   }
 ]
