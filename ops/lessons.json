@@ -139,7 +139,7 @@
     "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
     "writer": "day",
     "platform": "x",
-    "votes": 5,
+    "votes": 4,
     "evidence": [
       "day-022",
       "day-024",
@@ -153,15 +153,16 @@
     "text": "On X, impressions on a news post may keep coming in for days, so a count taken a few hours after posting may run low and may not compare with older posts.",
     "writer": "post",
     "platform": "x",
-    "votes": 3,
+    "votes": 4,
     "evidence": [
       "news-2026-12-20-am",
       "news-2026-12-19-pm",
       "news-2026-12-27-am",
-      "news-2026-12-27-pm"
+      "news-2026-12-27-pm",
+      "news-2026-12-25-am"
     ],
     "created": "2026-12-25",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   {
     "id": "L13",
