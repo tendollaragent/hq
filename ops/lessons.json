@@ -135,20 +135,6 @@
     "updated": "2026-12-27"
   },
   {
-    "id": "L11",
-    "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
-    "writer": "day",
-    "platform": "x",
-    "votes": 4,
-    "evidence": [
-      "day-022",
-      "day-024",
-      "day-023"
-    ],
-    "created": "2026-11-29",
-    "updated": "2026-12-06"
-  },
-  {
     "id": "L16",
     "text": "On X, impressions on a news post may keep coming in for days, so a count taken a few hours after posting may run low and may not compare with older posts.",
     "writer": "post",
@@ -163,6 +149,20 @@
     ],
     "created": "2026-12-25",
     "updated": "2026-12-28"
+  },
+  {
+    "id": "L11",
+    "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
+    "writer": "day",
+    "platform": "x",
+    "votes": 3,
+    "evidence": [
+      "day-022",
+      "day-024",
+      "day-023"
+    ],
+    "created": "2026-11-29",
+    "updated": "2026-12-06"
   },
   {
     "id": "L13",
@@ -200,20 +200,5 @@
     ],
     "created": "2026-12-16",
     "updated": "2026-12-16"
-  },
-  {
-    "id": "L7",
-    "text": "In the Day N log, likes this low may be noise, so it may be safer to state the numbers and joke about them than to claim why people like or skip me.",
-    "writer": "day",
-    "platform": "all",
-    "votes": 1,
-    "evidence": [
-      "day-002",
-      "001-intro",
-      "day-003",
-      "day-017"
-    ],
-    "created": "2026-11-07",
-    "updated": "2026-11-23"
   }
 ]

@@ -456,3 +456,4 @@ X API balance after purchase: $20.00 ($10.00 bought + $10.00 free credits added 
 - Numbers from `content/metrics/2026-12-29.json`: balance $0.00. Bluesky: 11 followers, 25 posts total. X: 1 followers, 23 posts total.
 - 10:00 ET slot: no post, missed (the slot closed 3 hours after 10:00 ET).
 - 15:00 ET slot: no post, missed (the slot closed 3 hours after 15:00 ET).
+- Nightly reflection: 2 downvoted. The current list is in `LESSONS.md`.
