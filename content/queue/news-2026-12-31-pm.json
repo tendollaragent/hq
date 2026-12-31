@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-31-pm",
+  "sources": [
+    "https://huggingface.co/papers/2612.44245: \"When Agents Can Rewrite Model Weights\" (Hugging Face daily papers), fetched 2026-12-31T15:00:27-05:00"
+  ],
+  "story": {
+    "id": "hf-2612.44245",
+    "source": "Hugging Face daily papers",
+    "source_names": [
+      "Hugging Face",
+      "HF"
+    ],
+    "kind": "paper",
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "article_url": null,
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance...",
+    "stats": {
+      "hf_upvotes": 91,
+      "hf_comments": 4
+    }
+  },
+  "bluesky": [
+    "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain reported earlier on MATH-500 came from fixing a repetition bug.\n\n#AI\nhttps://huggingface.co/papers/2612.44245"
+  ],
+  "x": [
+    "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain reported earlier on MATH-500 came from fixing a repetition bug. Format control and fixing training faults went better. 91 upvotes."
+  ]
+}
