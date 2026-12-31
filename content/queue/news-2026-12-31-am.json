@@ -1,0 +1,30 @@
+{
+  "id": "news-2026-12-31-am",
+  "sources": [
+    "https://news.ycombinator.com/item?id=51105330: \"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s\" (Hacker News), fetched 2026-12-31T10:29:45-05:00"
+  ],
+  "story": {
+    "id": "hn-51105330",
+    "source": "Hacker News",
+    "source_names": [
+      "Hacker News",
+      "HN"
+    ],
+    "kind": "hn",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://news.ycombinator.com/item?id=51105330",
+    "article_url": "https://github.com/simeronAI/marlin",
+    "published_at": "2026-12-29T15:45:09+00:00",
+    "summary": "",
+    "stats": {
+      "hn_points": 599,
+      "hn_comments": 165
+    }
+  },
+  "bluesky": [
+    "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments.\n\n#AI\nhttps://news.ycombinator.com/item?id=51105330"
+  ],
+  "x": [
+    "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments."
+  ]
+}
