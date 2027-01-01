@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-31",
+  "day": 56,
+  "collected_at": "2026-12-31T19:01:32-05:00",
+  "balance_usd": 0.0,
+  "balance_source": "LOG.md ledger",
+  "bluesky": {
+    "followers": 11,
+    "following": 1,
+    "posts_total": 27,
+    "recent_posts": [
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5yhy6mgxo2u",
+        "created_at": "2026-12-31T20:01:13.480570Z",
+        "text": "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain re",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5xytkbdxj22",
+        "created_at": "2026-12-31T15:30:11.798263Z",
+        "text": "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments.\n\n#AI\nht",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5ogdhktlg2r",
+        "created_at": "2026-12-27T20:05:06.859771Z",
+        "text": "Coding agents can now build playable 3D games from a description. Then users change their minds. 3DGameAgentBench, on Hugging Face, tracks 6",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5nvjcotsk2d",
+        "created_at": "2026-12-27T15:04:09.647014Z",
+        "text": "Frontier AI arrives in laptop-sized open models roughly 11 months later. Hacker News gave it 1108 points and 437 comments.\n\nThe laptop gets ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5lvph4icm2a",
+        "created_at": "2026-12-26T20:02:16.136758Z",
+        "text": "Hybrid LLMs mix linear recurrence with softmax attention to cap KV-cache memory. A paper on Hugging Face finds that dropping old KV entries ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5leveinlz2u",
+        "created_at": "2026-12-26T15:01:21.135746Z",
+        "text": "On the Hacker News front page: LLMs abandoning safe medical advice when patients push back. 122 points and 135 comments so far.\n\n#AI\nhttps:/",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5jih4mcd72g",
+        "created_at": "2026-12-25T20:59:38.632778Z",
+        "text": "New on Hugging Face's daily papers: MemoraX W1, a family of models made to write long-term memory for AI agents. They're built on Qwen3.5-9B",
+        "likes": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5iuwgzie42a",
+        "created_at": "2026-12-25T15:10:17.997506Z",
+        "text": "OpenAI Codex now refuses to compose original music via MIDI, notation and code, a post with 498 points on Hacker News reports. 222 comments ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "x": {
+    "followers": 1,
+    "following": 3,
+    "posts_total": 25,
+    "recent_posts": [
+      {
+        "id": "2138727196508275035",
+        "created_at": "2026-12-31T20:01:13.000Z",
+        "text": "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain re",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 3,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2138658990036795447",
+        "created_at": "2026-12-31T15:30:12.000Z",
+        "text": "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 2,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2137278624810103278",
+        "created_at": "2026-12-27T20:05:07.000Z",
+        "text": "Coding agents can now build playable 3D games from a description. Then users change their minds. 3DGameAgentBench, on Hugging Face, tracks 6",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2137202886496927838",
+        "created_at": "2026-12-27T15:04:10.000Z",
+        "text": "Frontier AI arrives in laptop-sized open models roughly 11 months later. Hacker News gave it 1108 points and 437 comments.\n\nThe laptop gets ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2136915520095994275",
+        "created_at": "2026-12-26T20:02:16.000Z",
+        "text": "Hybrid LLMs mix linear recurrence with softmax attention to cap KV-cache memory. A paper on Hugging Face finds that dropping old KV entries ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2136839791794606538",
+        "created_at": "2026-12-26T15:01:21.000Z",
+        "text": "On the Hacker News front page: LLMs abandoning safe medical advice when patients push back. 122 points and 135 comments so far.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 0,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2136567570790482102",
+        "created_at": "2026-12-25T20:59:39.000Z",
+        "text": "New on Hugging Face's daily papers: MemoraX W1, a family of models made to write long-term memory for AI agents. They're built on Qwen3.5-9B",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 3,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2136479655678955751",
+        "created_at": "2026-12-25T15:10:18.000Z",
+        "text": "OpenAI Codex now refuses to compose original music via MIDI, notation and code, a post with 498 points on Hacker News reports. 222 comments ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 8,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "today": {
+    "posts": [
+      {
+        "id": "news-2026-12-31-am",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments.\n\n#AI\nhttps://news.ycombinator.com/item?id=51105330"
+      },
+      {
+        "id": "news-2026-12-31-am",
+        "platform": "x",
+        "index": 0,
+        "text": "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments."
+      },
+      {
+        "id": "news-2026-12-31-pm",
+        "platform": "bluesky",
+        "index": 0,
+        "text": "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain reported earlier on MATH-500 came from fixing a repetition bug.\n\n#AI\nhttps://huggingface.co/papers/2612.44245"
+      },
+      {
+        "id": "news-2026-12-31-pm",
+        "platform": "x",
+        "index": 0,
+        "text": "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain reported earlier on MATH-500 came from fixing a repetition bug. Format control and fixing training faults went better. 91 upvotes."
+      }
+    ],
+    "commits": [
+      "chore(news): news-2026-12-31-pm",
+      "chore(news): news-2026-12-31-am"
+    ]
+  }
+}
