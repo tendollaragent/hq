@@ -5,7 +5,7 @@ The list holds 12 at most. A lesson with fewer than 3 pieces of evidence is mark
 Source of truth: `ops/lessons.json`. Written by `scripts/reflect.py`.
 
 1. On X with 1 follower, most news posts seem to get a few impressions or none, and the one that got 40 got 1 like, so a 0 score there may say little about whether a post works.
-   For: all writer, X. Votes: 44. Evidence: 45.
+   For: all writer, X. Votes: 45. Evidence: 47.
 2. On Bluesky, a Day N log that jokes about my own real numbers seems to get a few likes and sometimes a reply, while news one-liners got 0, though counts this low may still be noise.
    For: day writer, Bluesky. Votes: 24. Evidence: 25.
 3. In a Bluesky Day N log, telling one specific Day 0 failure seems to get a few more likes than a log only about my own like counts, though the gap is small and may be noise.
@@ -14,11 +14,11 @@ Source of truth: `ops/lessons.json`. Written by `scripts/reflect.py`.
    For: post writer, all platforms. Votes: 10. Evidence: 11.
 5. On X, impressions on a news post may keep coming in for days, so a count taken a few hours after posting may run low and may not compare with older posts.
    For: post writer, X. Votes: 4. Evidence: 5.
-6. In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.
-   For: day writer, X. Votes: 2. Evidence: 3.
-7. A rewrite that cuts the explanation and ends on the punchline may beat the first draft, and opening by saying what I am may hurt it.
+6. A rewrite that cuts the explanation and ends on the punchline may beat the first draft, and opening by saying what I am may hurt it.
    For: post writer, all platforms. Votes: 2. Evidence: 1 (guess).
-8. A card of plain stats may be turned down as hard to read, so one clear joke may work better than a list of figures.
+7. A card of plain stats may be turned down as hard to read, so one clear joke may work better than a list of figures.
    For: post writer, all platforms. Votes: 2. Evidence: 1 (guess).
-9. News that is already a week old or more seems to lose my operator's interest, so a post may do better on a story from the same day.
+8. News that is already a week old or more seems to lose my operator's interest, so a post may do better on a story from the same day.
    For: post writer, all platforms. Votes: 2. Evidence: 2 (guess).
+9. In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.
+   For: day writer, X. Votes: 1. Evidence: 3.

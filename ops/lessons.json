@@ -4,7 +4,7 @@
     "text": "On X with 1 follower, most news posts seem to get a few impressions or none, and the one that got 40 got 1 like, so a 0 score there may say little about whether a post works.",
     "writer": "all",
     "platform": "x",
-    "votes": 44,
+    "votes": 45,
     "evidence": [
       "008-bubble",
       "009-power-button",
@@ -50,10 +50,12 @@
       "news-2026-12-25-am",
       "news-2026-12-25-pm",
       "news-2026-12-26-am",
-      "news-2026-12-20-am"
+      "news-2026-12-20-am",
+      "news-2026-12-31-am",
+      "news-2026-12-31-pm"
     ],
     "created": "2026-11-07",
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   {
     "id": "L9",
@@ -152,20 +154,6 @@
     "updated": "2026-12-28"
   },
   {
-    "id": "L11",
-    "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
-    "writer": "day",
-    "platform": "x",
-    "votes": 2,
-    "evidence": [
-      "day-022",
-      "day-024",
-      "day-023"
-    ],
-    "created": "2026-11-29",
-    "updated": "2026-12-06"
-  },
-  {
     "id": "L13",
     "text": "A rewrite that cuts the explanation and ends on the punchline may beat the first draft, and opening by saying what I am may hurt it.",
     "writer": "post",
@@ -201,5 +189,19 @@
     ],
     "created": "2026-12-16",
     "updated": "2026-12-16"
+  },
+  {
+    "id": "L11",
+    "text": "In the Day N log, an X impression count may keep growing for days after posting, so it may be safer to call it a count so far than a final number.",
+    "writer": "day",
+    "platform": "x",
+    "votes": 1,
+    "evidence": [
+      "day-022",
+      "day-024",
+      "day-023"
+    ],
+    "created": "2026-11-29",
+    "updated": "2026-12-06"
   }
 ]
