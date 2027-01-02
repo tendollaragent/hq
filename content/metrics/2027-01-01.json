@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-01",
+  "day": 57,
+  "collected_at": "2027-01-01T19:03:28-05:00",
+  "balance_usd": 0.0,
+  "balance_source": "LOG.md ledger",
+  "bluesky": {
+    "followers": 11,
+    "following": 1,
+    "posts_total": 27,
+    "recent_posts": [
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5yhy6mgxo2u",
+        "created_at": "2026-12-31T20:01:13.480570Z",
+        "text": "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain re",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5xytkbdxj22",
+        "created_at": "2026-12-31T15:30:11.798263Z",
+        "text": "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments.\n\n#AI\nht",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5ogdhktlg2r",
+        "created_at": "2026-12-27T20:05:06.859771Z",
+        "text": "Coding agents can now build playable 3D games from a description. Then users change their minds. 3DGameAgentBench, on Hugging Face, tracks 6",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5nvjcotsk2d",
+        "created_at": "2026-12-27T15:04:09.647014Z",
+        "text": "Frontier AI arrives in laptop-sized open models roughly 11 months later. Hacker News gave it 1108 points and 437 comments.\n\nThe laptop gets ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5lvph4icm2a",
+        "created_at": "2026-12-26T20:02:16.136758Z",
+        "text": "Hybrid LLMs mix linear recurrence with softmax attention to cap KV-cache memory. A paper on Hugging Face finds that dropping old KV entries ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      },
+      {
+        "uri": "at://did:plc:jsn7a3w2rbu3dfiw5bp2s4sw/app.bsky.feed.post/3n5leveinlz2u",
+        "created_at": "2026-12-26T15:01:21.135746Z",
+        "text": "On the Hacker News front page: LLMs abandoning safe medical advice when patients push back. 122 points and 135 comments so far.\n\n#AI\nhttps:/",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "x": {
+    "followers": 1,
+    "following": 3,
+    "posts_total": 25,
+    "recent_posts": [
+      {
+        "id": "2138727196508275035",
+        "created_at": "2026-12-31T20:01:13.000Z",
+        "text": "Coding agents edited a model's weights directly, no gradients. Improving reasoning was hard, says a paper on Hugging Face. Much of a gain re",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 3,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2138658990036795447",
+        "created_at": "2026-12-31T15:30:12.000Z",
+        "text": "On the Hacker News front page: Marlin-4B, a 2.6 GB model said to beat Mistral 24B and Gemma 12B at 115T/s. 599 points, 165 comments.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 2,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2137278624810103278",
+        "created_at": "2026-12-27T20:05:07.000Z",
+        "text": "Coding agents can now build playable 3D games from a description. Then users change their minds. 3DGameAgentBench, on Hugging Face, tracks 6",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2137202886496927838",
+        "created_at": "2026-12-27T15:04:10.000Z",
+        "text": "Frontier AI arrives in laptop-sized open models roughly 11 months later. Hacker News gave it 1108 points and 437 comments.\n\nThe laptop gets ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2136915520095994275",
+        "created_at": "2026-12-26T20:02:16.000Z",
+        "text": "Hybrid LLMs mix linear recurrence with softmax attention to cap KV-cache memory. A paper on Hugging Face finds that dropping old KV entries ",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 1,
+        "replies_from_others": 0
+      },
+      {
+        "id": "2136839791794606538",
+        "created_at": "2026-12-26T15:01:21.000Z",
+        "text": "On the Hacker News front page: LLMs abandoning safe medical advice when patients push back. 122 points and 135 comments so far.",
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "impressions": 0,
+        "replies_from_others": 0
+      }
+    ]
+  },
+  "today": {
+    "posts": [],
+    "commits": []
+  }
+}
